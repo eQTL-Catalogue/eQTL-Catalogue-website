@@ -45,7 +45,7 @@ These two studies now include MAJIQ V3 as one of the quantification methods (QTD
 * QTS000049 (Nathan_2022_reannotated) - T-cells from 249 donors
 * QTS000050 (Cytoimmgen_reannotated) - naive and stimulated T-cells from 106 donors
 
-These five blood single-cell eQTL studies are based on the same underlying raw data as QTS000036-41 in eQTL Catalogue r7, but have now been re-processed with our new [eQTL-Catalogue/scQC](https://github.com/eQTL-Catalogue/scQC) workflow and cell types have been re-annotated with [eQTL-Catalogue/celltypist](https://github.com/eQTL-Catalogue/celltypist). See the [preprint]() for more details.
+These five blood single-cell eQTL studies are based on the same underlying raw data as QTS000036-41 in eQTL Catalogue r7, but have now been re-processed with our new [eQTL-Catalogue/scQC](https://github.com/eQTL-Catalogue/scQC) workflow and cell types have been re-annotated with [eQTL-Catalogue/celltypist](https://github.com/eQTL-Catalogue/celltypist).
 
 ### New visualisations in the eQTL Catalogue Browser - October 2024
 
