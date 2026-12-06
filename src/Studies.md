@@ -66,7 +66,7 @@ QTS000062 | [GAinS](https://doi.org/10.1016/j.xgen.2024.100587) | blood | | 630 
 | QTS000049 | [Nathan_2022_reannotated](https://doi.org/10.1038/s41586-022-04713-1) | T-cells |  | 249 | [phs002467](https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs002467) | [phs002025](https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs002025) |
 | QTS000050 | [Cytoimmgen_reannotated](https://doi.org/10.1038/s41588-022-01066-3) | T-cells | anti-CD3-CD28 | 106 | [EGAD00001008197](https://ega-archive.org/datasets/EGAD00001008197) | [EGAD00010002291](https://ega-archive.org/datasets/EGAD00010002291) |
 | QTS000051 | [Natri_2024](https://doi.org/10.1038/s41588-024-01702-0) | lung | | 105 | [GSE227136](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE227136) | [phs003521.v1.p1](https://dbgap.ncbi.nlm.nih.gov/study/phs003521.v1.p1/#study) |
-| QTS000056 | [DICE](https://doi.org/10.1038/s41588-024-01702-0) | lung | | 77 | [GSE227136](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE227136) | [phs003521.v1.p1](https://dbgap.ncbi.nlm.nih.gov/study/phs003521.v1.p1/#study) |
+| QTS000056 | [DICE](https://doi.org/10.1126/sciimmunol.abm2508) | lung | | 77 | [GSE227136](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE227136) | [phs003521.v1.p1](https://dbgap.ncbi.nlm.nih.gov/study/phs003521.v1.p1/#study) |
 | QTS000057 | [DICE_reannotated](https://doi.org/10.1126/sciimmunol.abm2508) | T-cells | | 77 | [phs001703.v6.p1](https://dbgap.ncbi.nlm.nih.gov/study/phs001703.v6.p1/#study) | [phs001703.v6.p1](https://dbgap.ncbi.nlm.nih.gov/study/phs001703.v6.p1/#study) |
 
 
