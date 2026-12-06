@@ -40,9 +40,13 @@ QTS000003 | [Bossini-Castillo_2019](https://doi.org/10.1016/j.xgen.2022.100117) 
 QTS000032 | [Aygün_2021](https://doi.org/10.1016/j.ajhg.2021.07.011) | neurons, neural progenitors | | 158 | 85 | [phs002493.v1.p1](https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs002493.v1.p1) | [phs002493.v1.p1](https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs002493.v1.p1) | |
 QTS000033 | [PISA](https://doi.org/10.1016/j.celrep.2021.109807) | pancreatic islets | | 127 | 127 | [EGAD00001007990](https://www.ebi.ac.uk/ega/datasets/EGAD00001007990) | [EGAD00010002218](https://www.ebi.ac.uk/ega/datasets/EGAD00010002218) | |
 QTS000034 | [Walker_2019](https://doi.org/10.1016/j.cell.2019.09.021) | neocortex | | 211 | 211 | [phs001900](https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs001900) | [phs001900](https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs001900) | |
+QTS000044 | [MAGE](https://doi.org/10.1038/s41586-024-07708-2) | LCLs[^2] | | 675 | 675 | [PRJNA851328](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA851328) | 1000 Genomes | |
 QTS000053 | [INTERVAL_RNA](https://doi.org/10.1038/s41588-025-02096-3) | blood | | 4729 | 4729 | [EGAD00001008015](https://ega-archive.org/datasets/EGAD00001008015) | [link](https://www.donorhealth-btru.nihr.ac.uk/research/blood-donors-bioresource/) | |
 QTS000054 | [INTERVAL_RNA_WGS](https://doi.org/10.1016/j.ajhg.2024.06.017) | blood | | 2892 | 2892 | [EGAD00001008015](https://ega-archive.org/datasets/EGAD00001008015) | [link](https://www.donorhealth-btru.nihr.ac.uk/research/blood-donors-bioresource/) | |
-QTS000044 | [MAGE](https://doi.org/10.1038/s41586-024-07708-2) | LCLs[^2] | | 675 | 675 | [PRJNA851328](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA851328) | 1000 Genomes | |
+QTS000055 | [AFR_LCL](https://doi.org/10.1101/2024.12.13.24318019) | LCLs[^2] | | 659 | 659 | [PRJNA1108327](https://www.ncbi.nlm.nih.gov/bioproject/?term=PRJNA1108327)| 1000 Genomes | |
+QTS000058 | [Nassiri_2025](https://doi.org/10.1038/s41467-025-63624-7) | monocytes | IFNg, LPS | 185 | 492 | [EGAD00001010176](https://ega-archive.org/datasets/EGAD00001010176)| [EGAD00001010176](https://ega-archive.org/datasets/EGAD00001010176) | |
+QTS000059 | [MacroMap](https://doi.org/10.1038/s41467-025-61670-9) | macrophages | multiple stimuli | 202 | 4530 | [EGAD00001003204](https://www.ebi.ac.uk/ega/datasets/EGAD00001003204); [PRJEB18997](https://www.ebi.ac.uk/ena/data/view/PRJEB18997) | [EGAD00001015380](https://ega-archive.org/datasets/EGAD00001015380) | |
+QTS000062 | [GAinS](https://doi.org/10.1016/j.xgen.2024.100587) | blood | | 630 | 630 | [EGAD00001008730](https://ega-archive.org/datasets/EGAD00001008730) | [EGAD00001015369](https://ega-archive.org/datasets/EGAD00001015369) | |
 
 ### Single-cell RNA-seq studies
 
@@ -54,12 +58,16 @@ QTS000044 | [MAGE](https://doi.org/10.1038/s41586-024-07708-2) | LCLs[^2] | | 67
 | QTS000039 | [Jerber_2021](https://doi.org/10.1038/s41588-021-00801-6) | dopaminergic neurons | rotenone | 194 | [EGAD00001006157](https://ega-archive.org/datasets/EGAD00001006157); [PRJEB38269](https://www.ebi.ac.uk/ena/browser/view/PRJEB38269) | [EGAD00010001147](https://www.ebi.ac.uk/ega/datasets/EGAD00010001147); [PRJEB11752](https://www.ebi.ac.uk/ena/data/view/PRJEB11752) |
 | QTS000040 | [Nathan_2022](https://doi.org/10.1038/s41586-022-04713-1) | T-cells |  | 249 | [phs002467](https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs002467) | [phs002025](https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs002025) |
 | QTS000041 | [Cytoimmgen](https://doi.org/10.1038/s41588-022-01066-3) | T-cells | anti-CD3-CD28 | 106 | [EGAD00001008197](https://ega-archive.org/datasets/EGAD00001008197) | [EGAD00010002291](https://ega-archive.org/datasets/EGAD00010002291) |
+| QTS000043 | [Neuroinflammation](https://doi.org/10.1038/s41588-026-02843-0) | microglia |  | 211 | [ERP181185](https://www.ebi.ac.uk/ena/browser/view/ERP181185) | [EGAD00010001147](https://www.ebi.ac.uk/ega/datasets/EGAD00010001147); [PRJEB11752](https://www.ebi.ac.uk/ena/data/view/PRJEB11752) |
+| QTS000045 | [IBDverse](https://doi.org/10.1038/s41586-026-10627-z) | intestinal biopsies, PBMC | Crohn’s disease | 421 | [EGAD00001015692](https://ega-archive.org/datasets/EGAD00001015692) | [EGAD00001016069](https://ega-archive.org/datasets/EGAD00001016069) |
 | QTS000046 | [Randoplh_2021_reannotated](https://doi.org/10.1126/science.abg0928) | PBMC | flu | 89 | [GSE162632](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE162632) | [PRJNA736483](https://www.ncbi.nlm.nih.gov/bioproject/?term=PRJNA736483)|
 | QTS000047 | [Perez_2022_reannotated](https://doi.org/10.1126/science.abf1970) | PBMC | lupus | 193 | [GSE137029](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE137029) | [phs002812.v1.p1](https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs002812.v1.p1) |
 | QTS000048 | [OneK1K_reannotated](https://doi.org/10.1126/science.abf3041) | PBMC |  | 981 | [GSE196830](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE196830) | [Zenodo](https://zenodo.org/records/7619796) |
 | QTS000049 | [Nathan_2022_reannotated](https://doi.org/10.1038/s41586-022-04713-1) | T-cells |  | 249 | [phs002467](https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs002467) | [phs002025](https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs002025) |
 | QTS000050 | [Cytoimmgen_reannotated](https://doi.org/10.1038/s41588-022-01066-3) | T-cells | anti-CD3-CD28 | 106 | [EGAD00001008197](https://ega-archive.org/datasets/EGAD00001008197) | [EGAD00010002291](https://ega-archive.org/datasets/EGAD00010002291) |
-| QTS000045 | [IBDverse](https://doi.org/10.1038/s41586-026-10627-z) | intestinal biopsies, PBMC | Crohn’s disease | 421 | [EGAD00001015692](https://ega-archive.org/datasets/EGAD00001015692) | [EGAD00001016069](https://ega-archive.org/datasets/EGAD00001016069) |
+| QTS000051 | [Natri_2024](https://doi.org/10.1038/s41588-024-01702-0) | lung | | 105 | [GSE227136](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE227136) | [phs003521.v1.p1](https://dbgap.ncbi.nlm.nih.gov/study/phs003521.v1.p1/#study) |
+| QTS000056 | [DICE](https://doi.org/10.1038/s41588-024-01702-0) | lung | | 77 | [GSE227136](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE227136) | [phs003521.v1.p1](https://dbgap.ncbi.nlm.nih.gov/study/phs003521.v1.p1/#study) |
+| QTS000057 | [DICE_reannotated](https://doi.org/10.1126/sciimmunol.abm2508) | T-cells | | 77 | [phs001703.v6.p1](https://dbgap.ncbi.nlm.nih.gov/study/phs001703.v6.p1/#study) | [phs001703.v6.p1](https://dbgap.ncbi.nlm.nih.gov/study/phs001703.v6.p1/#study) |
 
 
 ### Microarray studies
@@ -82,7 +90,7 @@ QTS000042 | [Kim-Hellmuth_2017](https://doi.org/10.1038/s41467-017-00366-1) | mo
 QTS000035 | [Sun_2018](https://doi.org/10.1038/s41586-018-0175-2) | plasma | | 3301 | 3301 | [EGAD00001004080](https://www.ebi.ac.uk/ega/datasets/EGAD00001004080) | [EGAD00010001544](https://www.ebi.ac.uk/ega/datasets/EGAD00010001544)
 
 ### Imported studies
-Although we generally prefer to reprocess all studies incldued in the eQTL Catalogue, we have also made original summary statistics available from a few large-scale eQTL studies. These summary statistis can be accessed using both our REST API and FTP and follow the same general format. However, these studies have used independent gene expression quantification and genotype quality control workflows, so some systematic differences in eQTL results are expected.
+Although we generally prefer to reprocess all studies incldued in the eQTL Catalogue, we have also made original summary statistics available from some large-scale eQTL studies. These studies have used independent gene expression quantification and genotype quality control workflows, so some systematic differences in eQTL results are expected.
 
 | Study | Cell types or tissues | Conditions | Samples | Donors | Quantification | Raw expression data | Raw genotype data | Summary statistics source |
 |---|---|---|---|---|---|---|---|---|---|
