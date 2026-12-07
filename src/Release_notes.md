@@ -7,11 +7,11 @@ order: 8
 
 ## Release notes
 
-### eQTL Catalogue r8 final release - December 2026
+### eQTL Catalogue release 8 - December 2026
 
 The final version of eQTL Catalogue release 8 is now available for download from the eQTL Catalogue [FTP server](https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/r8/).
 
-The final release brings four new bulk eQTL studies and four new single-cell eQTL studies. These are in addition to the 10 studies published with our pre-releases in January and September this year.
+The final release brings four new bulk eQTL studies and four new single-cell eQTL studies. These are in addition to the 10 studies published with our pre-releases in January and September this year (see below).
 
 #### New bulk studies
 * QTS000055 ([AFR_LCL](https://doi.org/10.1101/2024.12.13.24318019)) - lymphoblastoid cell lines derived from 1000 Genomes AFR ancestry donors (n = 659)
