@@ -11,20 +11,21 @@ order: 4
 
 Uniformly processed summary statistics and fine mapping results can be downloaded from our [FTP site](http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/r8).
 
-The metadata for all datasets can be found here: [release 8](https://github.com/eQTL-Catalogue/eQTL-Catalogue-resources/blob/master/data_tables/dataset_metadata_r8.tsv), [release 7](https://github.com/eQTL-Catalogue/eQTL-Catalogue-resources/blob/master/data_tables/dataset_metadata_r7.tsv).
-
-For release 7, the URLs of all individual tab-delimited files together with metadata can be found [here](https://github.com/kauralasoo/eQTL-Catalogue-resources/blob/master/tabix/).
+The metadata for all datasets can be found here: [release 8](https://github.com/eQTL-Catalogue/eQTL-Catalogue-resources/blob/master/data_tables/dataset_metadata_r8.tsv).
 
 All file formats are explained [here](https://github.com/eQTL-Catalogue/eQTL-Catalogue-resources/blob/master/tabix/Columns.md).
+
+The parquet files can be [queried](https://github.com/eQTL-Catalogue/eQTL-Catalogue-resources/blob/master/tutorials/querying_parquet_files_remotely.md) directly over FTP with DuckDB, thus removing the need to download the very large nominal summary statistics files. 
 
 ### Fine-mapped credible sets
 Fine mapping results for individual datasets can be downloaded from here: [release 8](https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/r8/susie/), [release 7](http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/susie/).
 
 Merged credible set files for all quantification methods can be downloaded from here: [release 8](https://doi.org/10.5281/zenodo.22846841), [release 7](https://doi.org/10.5281/zenodo.23350543).
 
-### Tabix
+### Tabix (release 7)
 
-Tabix access has now been deprecated, but remains available for legacy release 7 datasets. 
+Tabix access has now been deprecated, but remains available for legacy release 7 [datasets](https://github.com/eQTL-Catalogue/eQTL-Catalogue-resources/blob/master/data_tables/dataset_metadata_r7.tsv). The URLs of all individual tab-delimited files together with metadata can be found [here](https://github.com/kauralasoo/eQTL-Catalogue-resources/blob/master/tabix/).
+
 
 Instead of downloading the full tab-delimited files from the FTP, you can also use [tabix](http://www.htslib.org/doc/tabix.1.html) to access specific regions from those files. For example, to fetch the association between [rs4239702](http://www.ensembl.org/Homo_sapiens/Variation/Explore?r=20:46120112-46121112;v=rs4239702;vdb=variation;vf=528871173) variant and all genes in the +/- 1Mb window in the monocyte samples from the BLUEPRINT study (QTD000021), you can use the following command:
 
