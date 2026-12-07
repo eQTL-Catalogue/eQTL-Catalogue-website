@@ -20,7 +20,7 @@ All file formats are explained [here](https://github.com/eQTL-Catalogue/eQTL-Cat
 ### Fine-mapped credible sets
 Fine mapping results for individual datasets can be downloaded from here: [release 8](https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/r8/susie/), [release 7](http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/susie/).
 
-Merged credible set files for all quantification methods can be downloaded from here: [release 8](https://zenodo.org/records/22846842), [release 7](https://doi.org/10.5281/zenodo.23350543).
+Merged credible set files for all quantification methods can be downloaded from here: [release 8](https://doi.org/10.5281/zenodo.22846841), [release 7](https://doi.org/10.5281/zenodo.23350543).
 
 ### Tabix
 
