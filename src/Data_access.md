@@ -9,20 +9,22 @@ order: 4
 
 ### FTP downloads
 
-On our [FTP site](http://ftp.ebi.ac.uk/pub/databases/spot/eQTL) you will find both tab-delimited flat files as well as parquet files.
+Uniformly processed summary statistics and fine mapping results can be downloaded from our [FTP site](http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/r8).
 
-The metadata for all uniformly processed datasets can be found here: [release 7](https://github.com/eQTL-Catalogue/eQTL-Catalogue-resources/blob/master/data_tables/dataset_metadata_r7.tsv), [pre-release 8](https://github.com/eQTL-Catalogue/eQTL-Catalogue-resources/blob/master/data_tables/dataset_metadata_r8_beta.tsv).
+The metadata for all datasets can be found here: [release 8](https://github.com/eQTL-Catalogue/eQTL-Catalogue-resources/blob/master/data_tables/dataset_metadata_r8.tsv), [release 7](https://github.com/eQTL-Catalogue/eQTL-Catalogue-resources/blob/master/data_tables/dataset_metadata_r7.tsv).
 
-The URLs of all individual tab-delimited files together with metadata can be found [here](https://github.com/kauralasoo/eQTL-Catalogue-resources/blob/master/tabix/).
+For release 7, the URLs of all individual tab-delimited files together with metadata can be found [here](https://github.com/kauralasoo/eQTL-Catalogue-resources/blob/master/tabix/).
 
 All file formats are explained [here](https://github.com/eQTL-Catalogue/eQTL-Catalogue-resources/blob/master/tabix/Columns.md).
 
 ### Fine-mapped credible sets
-Fine mapping results for individual datasets can be downloaded from here: [release 7](http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/susie/), [pre-release 8](https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/r8_beta/susie/).
+Fine mapping results for individual datasets can be downloaded from here: [release 8](https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/r8/susie/), [release 7](http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/susie/).
 
-Merged credible set files for all quantification methods can be downloaded from here: [pre-release 8](https://zenodo.org/records/22846842).
+Merged credible set files for all quantification methods can be downloaded from here: [release 8](https://zenodo.org/records/22846842), [release 7](https://doi.org/10.5281/zenodo.23350543).
 
 ### Tabix
+
+Tabix access has now been deprecated, but remains available for legacy release 7 datasets. 
 
 Instead of downloading the full tab-delimited files from the FTP, you can also use [tabix](http://www.htslib.org/doc/tabix.1.html) to access specific regions from those files. For example, to fetch the association between [rs4239702](http://www.ensembl.org/Homo_sapiens/Variation/Explore?r=20:46120112-46121112;v=rs4239702;vdb=variation;vf=528871173) variant and all genes in the +/- 1Mb window in the monocyte samples from the BLUEPRINT study (QTD000021), you can use the following command:
 
@@ -43,7 +45,7 @@ However, please note that frequent tabix requests to the FTP server are sometime
 The RESTful API has now been deprecated and is no longer available.
 
 ### ELIXIR-Estonia credible set browser
-ELIXIR-Estonia has developed an interactive [credible set browser](https://elixir.ut.ee/eqtl/), where you can quickly check if your variant of interest is likely to be a causal eQTL variant. 
+ELIXIR-Estonia has developed an interactive [credible set browser](https://elixir.ut.ee/eqtl/), where you can quickly check if your variant of interest is likely to be a causal eQTL variant. The browser currently displays data from release 7.
 
 #### Examples
 * Inflammatory bowel disease lead variant at the PDGFB locus: [rs2413583](https://elixir.ut.ee/eqtl/?rsid=rs2413583)
