@@ -7,6 +7,28 @@ order: 8
 
 ## Release notes
 
+### eQTL Catalogue r8 final release - December 2026
+
+The final version of eQTL Catalogue release 8 is now available for download from the eQTL Catalogue [FTP server](https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/r8/).
+
+The final release brings four new bulk eQTL studies and four new single-cell eQTL studies. These are in addition to the 10 studies published with our pre-releases in January and September this year.
+
+#### New bulk studies
+* QTS000055 ([AFR_LCL](https://doi.org/10.1101/2024.12.13.24318019)) - lymphoblastoid cell lines derived from 1000 Genomes AFR ancestry donors (n = 659)
+* QTS000058 ([Nassiri_2025](https://doi.org/10.1038/s41467-025-63624-7)) - monocytes stimulated with IFNg and LPS (n = 185)
+* QTS000059 ([MacroMap](https://doi.org/10.1038/s41467-025-61670-9)) - iPSC-derived macrophages across 24 cellular conditions (n = 202)
+* QTS000062 ([GAinS](https://doi.org/10.1016/j.xgen.2024.100587)) - whole blood RNA-seq from a sepsis cohort (n = 630)
+
+#### New single-cell studies
+* QTS000043 ([Perez-Alcantara_2026](https://doi.org/10.1038/s41588-026-02843-0)) - iPSC-derived microglia exposed to LPS and iFNg (n = 211)
+* QTS000051 ([Natri_2024](https://doi.org/10.1038/s41588-024-01702-0)) - lung tissue (n = 105)
+* QTS000056 ([DICE](https://doi.org/10.1126/sciimmunol.abm2508)) - sorted T-cell populations (n = 77)
+* QTS000057 ([DICE_reannotated](https://doi.org/10.1126/sciimmunol.abm2508)) - T-cells (n = 77)
+
+Metadata for all studies and datasets is available from [here](https://github.com/eQTL-Catalogue/eQTL-Catalogue-resources/blob/master/data_tables/dataset_metadata_r8.tsv). 
+
+Data from release 7 remains available for the time being, but we encourage all users to migrate to release 8.
+
 ### eQTL Catalogue r8 pre-release - September 2026 update
 
 The final eQTL Catalogue r8 release is now scheduled for December 2026. In the meantime, we are happy to announce that we have just added three more studies to the eQTL Catalogue r8 pre-release.
@@ -18,7 +40,7 @@ The final eQTL Catalogue r8 release is now scheduled for December 2026. In the m
 #### New single-cell studies
 * QTS000044 (IBDverse) - [Cell-type-resolved genetic variation shapes inflammatory bowel disease risk](https://doi.org/10.1038/s41586-026-10627-z)
 
-The metadata for these studies can be found [here](https://github.com/eQTL-Catalogue/eQTL-Catalogue-resources/blob/master/data_tables/dataset_metadata_r8_beta.tsv).
+The metadata for these studies can be found [here](https://github.com/eQTL-Catalogue/eQTL-Catalogue-resources/blob/master/data_tables/dataset_metadata_r8.tsv).
 
 ### eQTL Catalogue r8 pre-release - January 2026
 
@@ -30,7 +52,7 @@ The r8 pre-release brings several important updates, including:
 * Optimised handling of molecular trait prinicipal components as covariates in association testing to increase statistical power ([link](https://github.com/eQTL-Catalogue/eQTL-Catalogue-resources/blob/master/tutorials/choosing_n_pheno_pcs.txt)).
 * Re-designed single-cell RNA-seq processing and eQTL mapping workflows, as described in this [preprint]().
 
-The metadata for the studies and datasets included in r8 pre-release can be found [here](https://github.com/eQTL-Catalogue/eQTL-Catalogue-resources/blob/master/data_tables/dataset_metadata_r8_beta.tsv) and the processed data can be downloaded from [here](https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/r8_beta/). The work to re-process all existing eQTL Catalogue studies with the updated workflows is currently ongoing. 
+The metadata for the studies and datasets included in r8 pre-release can be found [here](https://github.com/eQTL-Catalogue/eQTL-Catalogue-resources/blob/master/data_tables/dataset_metadata_r8.tsv) and the processed data can be downloaded from [here](https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/r8/). The work to re-process all existing eQTL Catalogue studies with the updated workflows is currently ongoing. 
 
 #### New bulk studies
 * QTS000053 (INTERVAL_RNA) - whole blood from 4,729 individuals (imputed array genotypes)
