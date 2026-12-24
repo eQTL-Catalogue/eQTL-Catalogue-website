@@ -22,6 +22,12 @@ Fine mapping results for individual datasets can be downloaded from here: [relea
 
 Merged credible set files for all quantification methods can be downloaded from here: [release 8](https://doi.org/10.5281/zenodo.22846841), [release 7](https://doi.org/10.5281/zenodo.23350543).
 
+### ELIXIR-Estonia eQTL Catalogue Browser
+ELIXIR-Estonia has developed an interactive [eQTL Catalogue Browser](https://elixir.ut.ee/eqtl/), where you can quickly check if your variant of interest overlaps a molecular QTL credible set. The browser also provides boxplots and read coverage plots to improve the interpretation of splicing QTLs.
+
+#### Examples
+* Inflammatory bowel disease lead variant at the PDGFB locus: [rs2413583](https://elixir.ut.ee/eqtl/?rsid=rs2413583)
+
 ### Tabix (release 7)
 
 Tabix access has now been deprecated, but remains available for legacy release 7 [datasets](https://github.com/eQTL-Catalogue/eQTL-Catalogue-resources/blob/master/data_tables/dataset_metadata_r7.tsv). The URLs of all individual tab-delimited files together with metadata can be found [here](https://github.com/kauralasoo/eQTL-Catalogue-resources/blob/master/tabix/).
@@ -38,24 +44,13 @@ You can also use curl to access column names:
 curl -s ftp://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000002/QTD000021/QTD000021.all.tsv.gz | zcat | head -n 1
 ```
 
-
 However, please note that frequent tabix requests to the FTP server are sometimes interpreted as denial-of-service (DoS) attacks by the EBI firewall. This can result in your IP address being blacklisted which then needs to be manually whitelisted again. The root cause is that both tabix requests and DoS attacks on the FTP manifest as frequent incomplete file download attempts in a short period of time. We thus recommend limiting the frequency of tabix requests (e.g. one request in every couple of seconds) or downloading the full summary statistics files if many requests need to be made.
 
-### RESTful API
-
-The RESTful API has now been deprecated and is no longer available.
-
-### ELIXIR-Estonia credible set browser
-ELIXIR-Estonia has developed an interactive [credible set browser](https://elixir.ut.ee/eqtl/), where you can quickly check if your variant of interest is likely to be a causal eQTL variant. The browser currently displays data from release 7.
-
-#### Examples
-* Inflammatory bowel disease lead variant at the PDGFB locus: [rs2413583](https://elixir.ut.ee/eqtl/?rsid=rs2413583)
-
-Complete fine mapping results can be downloaded from our [FTP](ftp://ftp.ebi.ac.uk/pub/databases/spot/eQTL/credible_sets/).
 
 ## Tutorials
 
-* [Using tabix in R to fetch summary statistics and perform colocalisation](http://htmlpreview.github.io/?https://github.com/kauralasoo/eQTL-Catalogue-resources/blob/master/tutorials/tabix_use_case.html)
+* [Querying eQTL Catalogue parquet files without downloading them](https://github.com/eQTL-Catalogue/eQTL-Catalogue-resources/blob/master/tutorials/querying_parquet_files_remotely.md)
+* [Using tabix in R to fetch summary statistics and perform colocalisation (release 7)](http://htmlpreview.github.io/?https://github.com/kauralasoo/eQTL-Catalogue-resources/blob/master/tutorials/tabix_use_case.html)
 
 ## Frequently Asked Questions (FAQ)
 #### Which allele is the effect allele? 
@@ -71,4 +66,4 @@ Multi-allelic variants are included in the analysis, but they are split over mul
 X chromosome QTLs were added in release 5. List of studies with X chromosome QTLs can be found [here](https://github.com/eQTL-Catalogue/eQTL-Catalogue-resources/blob/master/data_tables/chrX_genotypes.tsv).
 
 #### Can you provide access to additional data not described on this page?
-We often get requests to access additional data that are not available from our FTP server or the credible set browser. Most commonly, these involve full nominal summary statistics for all tested exons or leafcutter junctions in a subset of eQTL Catalogue tissues or datasets. Unfortunately, we do not store these results long term due to space constraints, and we are thus unable to respond to such individual _ad hoc_ requests.
+We often get requests to access additional data that are not available from our FTP server or the eQTL Catalogue browser. Most commonly, these involve full nominal summary statistics for all tested exons or leafcutter junctions in a subset of eQTL Catalogue tissues or datasets. Unfortunately, we do not store these results long term due to space constraints, and we are thus unable to respond to such individual _ad hoc_ requests.
